@@ -200,7 +200,7 @@ const ScannerDashboard = () => {
                     <div className="flex items-center space-x-2 lg:space-x-4">
                         <div className="flex items-center">
                             <ScanLine className="w-5 h-5 lg:w-6 lg:h-6 mr-1 lg:mr-2 text-teal-600" />
-                            <span className="hidden sm:inline font-bold text-lg lg:text-xl text-slate-900 tracking-tight">Kolam Renang UNY Scanner</span>
+                            <span className="hidden sm:inline font-bold text-lg lg:text-xl text-slate-900 tracking-tight">AquaSystem Scanner</span>
                             <span className="sm:hidden font-bold text-base text-slate-900">Scanner</span>
                         </div>
                         <div className="hidden md:block h-6 w-px bg-slate-200 mx-2"></div>

@@ -44,7 +44,7 @@ const AdminLayout = () => {
     || menuItems.find(item => location.pathname.startsWith(item.path) && item.path !== '/admin')
     || menuItems[0];
 
-  const pageTitle = activeItem ? activeItem.label : 'Kolam Renang UNY';
+  const pageTitle = activeItem ? activeItem.label : 'AquaSystem';
   const pageSubtitle = activeItem ? activeItem.subtitle : '';
 
   return (
@@ -57,7 +57,7 @@ const AdminLayout = () => {
             <div className="flex items-center gap-4">
               <PoolLogo className="w-12 h-12 rounded-xl shadow-lg shadow-teal-900/50" />
               <div>
-                <h1 className="text-lg font-bold leading-tight" style={{ fontFamily: 'Outfit' }}>Kolam Renang UNY</h1>
+                <h1 className="text-lg font-bold leading-tight" style={{ fontFamily: 'Outfit' }}>AquaSystem</h1>
                 <p className="text-xs text-slate-400 mt-1 font-medium">{t('admin.panel')}</p>
               </div>
             </div>
@@ -86,7 +86,7 @@ const AdminLayout = () => {
 
           {/* Copyright */}
           <div className="p-4 border-t border-slate-800 text-center">
-            <p className="text-xs text-slate-500 font-medium">PKLUNY STEWA 2025/2026</p>
+            <p className="text-xs text-slate-500 font-medium">AquaSystem Management 2025/2026</p>
           </div>
         </div>
       </aside>

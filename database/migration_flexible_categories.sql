@@ -1,5 +1,5 @@
 -- =============================================
--- Kolam Renang UNY - Migration Script
+-- AquaSystem - Migration Script
 -- Add Flexible Ticket Categories
 -- =============================================
 -- Run this script on your existing Supabase database

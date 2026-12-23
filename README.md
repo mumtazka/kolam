@@ -6,8 +6,8 @@ hore dadi
 
 dummy 
 Role	Email	Password
-ADMIN	admin@kolamuny.ac.id	admin123
-RECEPTIONIST	resepsionis@kolamuny.ac.id	admin123
-SCANNER	scanner@kolamuny.ac.id	admin123
+ADMIN	admin@aquasystem.id	admin123
+RECEPTIONIST	resepsionis@aquasystem.id	admin123
+SCANNER	scanner@aquasystem.id	admin123
 
 sama ada update ui, sama fungsi tipis tipis

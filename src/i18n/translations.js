@@ -52,7 +52,7 @@ export const translations = {
         },
         auth: {
             login: 'Masuk',
-            title: 'Kolam Renang UNY',
+            title: 'AquaSystem',
             subtitle: 'Sistem Manajemen Tiket',
             email: 'Email',
             password: 'Kata Sandi',
@@ -465,7 +465,7 @@ export const translations = {
         },
         auth: {
             login: 'Login',
-            title: 'UNY Swimming Pool',
+            title: 'AquaSystem',
             subtitle: 'Ticket Management System',
             email: 'Email',
             password: 'Password',

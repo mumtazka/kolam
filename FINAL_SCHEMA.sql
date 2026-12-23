@@ -393,9 +393,9 @@ CREATE POLICY "anon_all_weekly_schedules" ON weekly_schedules FOR ALL TO anon US
 CREATE POLICY "authenticated_all_weekly_schedules" ON weekly_schedules FOR ALL TO authenticated USING (true) WITH CHECK (true);
 
 INSERT INTO users (id, email, password_hash, name, role, is_active) VALUES
-('a1b2c3d4-e5f6-7890-abcd-ef1234567890', 'admin@kolamuny.ac.id', '$2b$12$t4jgDb70VS/LdipRifKNCOiQGECNhTsdpN3NG7sO50o4BQUlb89Gq', 'Administrator', 'ADMIN', true),
-('b2c3d4e5-f6a7-8901-bcde-f23456789012', 'resepsionis@kolamuny.ac.id', '$2b$12$t4jgDb70VS/LdipRifKNCOiQGECNhTsdpN3NG7sO50o4BQUlb89Gq', 'Resepsionis Satu', 'RECEPTIONIST', true),
-('c3d4e5f6-a7b8-9012-cdef-345678901234', 'scanner@kolamuny.ac.id', '$2b$12$t4jgDb70VS/LdipRifKNCOiQGECNhTsdpN3NG7sO50o4BQUlb89Gq', 'Scanner Satu', 'SCANNER', true);
+('a1b2c3d4-e5f6-7890-abcd-ef1234567890', 'admin@aquasystem.id', '$2b$12$t4jgDb70VS/LdipRifKNCOiQGECNhTsdpN3NG7sO50o4BQUlb89Gq', 'Administrator', 'ADMIN', true),
+('b2c3d4e5-f6a7-8901-bcde-f23456789012', 'resepsionis@aquasystem.id', '$2b$12$t4jgDb70VS/LdipRifKNCOiQGECNhTsdpN3NG7sO50o4BQUlb89Gq', 'Resepsionis Satu', 'RECEPTIONIST', true),
+('c3d4e5f6-a7b8-9012-cdef-345678901234', 'scanner@aquasystem.id', '$2b$12$t4jgDb70VS/LdipRifKNCOiQGECNhTsdpN3NG7sO50o4BQUlb89Gq', 'Scanner Satu', 'SCANNER', true);
 
 INSERT INTO pools (id, name, depth, area, description, active) VALUES
 ('d4e5f6a7-b8c9-0123-def4-567890123456', 'Kolam Anak', '40 cm', 100.00, 'Kolam untuk anak-anak', true),

@@ -708,7 +708,7 @@ const ReceptionistDashboard = () => {
                     >
                       {/* Header */}
                       <div className="text-center w-full">
-                        <h2 className="text-sm font-bold text-black uppercase leading-none">Kolam Renang UNY</h2>
+                        <h2 className="text-sm font-bold text-black uppercase leading-none">AquaSystem</h2>
                         <h3 className="text-[10px] font-semibold text-black uppercase leading-none mt-1">{ticket.category_name}</h3>
                       </div>
 
@@ -899,7 +899,7 @@ const ReceptionistDashboard = () => {
                 {/* Header - Venue Info */}
                 <div className="text-center w-full pb-1">
                   <h2 className="text-[12px] font-bold leading-tight text-black" style={{ fontFamily: 'Inter, sans-serif' }}>Kolam Renang</h2>
-                  <h2 className="text-[12px] font-bold leading-tight text-black" style={{ fontFamily: 'Inter, sans-serif' }}>Vokasi UNY</h2>
+                  <h2 className="text-[12px] font-bold leading-tight text-black" style={{ fontFamily: 'Inter, sans-serif' }}>AquaSystem</h2>
                   <p className="text-[9px] text-black leading-tight" style={{ fontFamily: 'Inter, sans-serif' }}>Jl Mandung, Pengasih, Kulon Progo</p>
                 </div>
 
@@ -954,8 +954,8 @@ const ReceptionistDashboard = () => {
                 {/* Footer - Contact Info */}
                 <div className="text-center w-full pt-1 mt-auto border-t border-black">
                   <p className="text-[8px] font-semibold text-black leading-tight mb-0.5" style={{ fontFamily: 'Inter, sans-serif' }}>{user?.full_name || user?.email?.split('@')[0] || 'Staff'}</p>
-                  <p className="text-[7px] text-black leading-tight" style={{ fontFamily: 'Inter, sans-serif' }}>kolamrenangwates@uny.ac.id</p>
-                  <p className="text-[7px] text-black leading-tight" style={{ fontFamily: 'Inter, sans-serif' }}>IG: @kolamrenang_vokasiunywates</p>
+                  <p className="text-[7px] text-black leading-tight" style={{ fontFamily: 'Inter, sans-serif' }}>info@aquasystem.id</p>
+                  <p className="text-[7px] text-black leading-tight" style={{ fontFamily: 'Inter, sans-serif' }}>IG: @aquasystem</p>
                   <p className="text-[7px] text-black leading-tight" style={{ fontFamily: 'Inter, sans-serif' }}>0852-2562-0011</p>
                 </div>
 
